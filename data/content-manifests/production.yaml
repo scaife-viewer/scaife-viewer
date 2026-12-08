@@ -1,11 +1,11 @@
 PerseusDL/canonical-latinLit:
   ref: 0.0.33195683883
-  sha: 73723c273e0a3da6189d0fe09c0e6d724d87376b
+  sha: 54a95084e01e64b893a92ecc79db25f410665bad
   tarball_url: https://api.github.com/repos/PerseusDL/canonical-latinLit/tarball/0.0.33195683883
 PerseusDL/canonical-greekLit:
-  ref: 0.0.47159586213
-  sha: cc8a039fd0cecbf2d03738b8bf013f0335595303
-  tarball_url: https://api.github.com/repos/PerseusDL/canonical-greekLit/tarball/0.0.47159586213
+  ref: 0.0.48158706228
+  sha: 8eaad8b8140c96ff6dbbb3aa750af81b88e46807
+  tarball_url: https://api.github.com/repos/PerseusDL/canonical-greekLit/tarball/0.0.48158706228
 PerseusDL/canonical-engLit:
   ref: 0.0.27775717410
   sha: f73fc156828cbf97b7a06f1eefa320b0af7b5a2b
