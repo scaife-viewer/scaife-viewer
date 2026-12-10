@@ -1,6 +1,6 @@
 PerseusDL/canonical-latinLit:
   ref: 0.0.33195683883
-  sha: 54a95084e01e64b893a92ecc79db25f410665bad
+  sha: ec4cd4eacc2fb15239e769bb45e8cc4770ee2412
   tarball_url: https://api.github.com/repos/PerseusDL/canonical-latinLit/tarball/0.0.33195683883
 PerseusDL/canonical-greekLit:
   ref: 0.0.48158706228
