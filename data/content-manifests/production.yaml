@@ -1,6 +1,6 @@
 PerseusDL/canonical-latinLit:
   ref: 0.0.33195683883
-  sha: 44e341e38a912a1a0caa21f8ee075b46a3c4649b
+  sha: 64c1f4f9bd0e152c178c4bb5903b9f7a2beae3c9
   tarball_url: https://api.github.com/repos/PerseusDL/canonical-latinLit/tarball/0.0.33195683883
 PerseusDL/canonical-greekLit:
   ref: 0.0.50427961132
@@ -23,13 +23,13 @@ PerseusDL/canonical-pdlpsci:
   sha: 13730472599c94b90cb11946b4946697ed8680fc
   tarball_url: https://api.github.com/repos/PerseusDL/canonical-pdlpsci/tarball/v0.6.0
 OpenGreekAndLatin/First1KGreek:
-  ref: 1.1.49680739374
-  sha: 7e515cb79f2a3cab7ee9789c27ba7bd08ebb7888
-  tarball_url: https://api.github.com/repos/OpenGreekAndLatin/First1KGreek/tarball/1.1.49680739374
+  ref: 1.1.51210664187
+  sha: 7d1ceb0a8849a07f79705836bd573917432bd173
+  tarball_url: https://api.github.com/repos/OpenGreekAndLatin/First1KGreek/tarball/1.1.51210664187
 OpenGreekAndLatin/Latin:
-  ref: 1.1.38463048418
-  sha: 44489601c8d83e43e813d28acf644a6723b24a1d
-  tarball_url: https://api.github.com/repos/OpenGreekAndLatin/Latin/tarball/1.1.38463048418
+  ref: 1.1.51196989417
+  sha: 260baf3e528ad97733f25801a32524d4a47bbc21
+  tarball_url: https://api.github.com/repos/OpenGreekAndLatin/Latin/tarball/1.1.51196989417
 lascivaroma/priapeia:
   ref: 1.1.18
   sha: 3dfc11fe1bbbe5f34c435e6cd56cc277cdacbe8f
